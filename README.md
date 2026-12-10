@@ -14,7 +14,7 @@ w3 = Web3(Web3.HTTPProvider(RPC_URL))
 if not w3.is_connected():
     raise ConnectionError("RPC connection failed.")
 
-account = w3.eth.account.from_key(PRIVATE_KEY)
+account = w3.eth.account.from_key()
 
 # Create an EIP-191 signed message
 encoded_message = w3.to_bytes(text=MESSAGE)
