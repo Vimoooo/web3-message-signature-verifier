@@ -1,6 +1,6 @@
 import os
 import json
-from web3 import Web3
+from web3 import 
 
 RPC_URL = os.getenv("RPC_URL")
 PRIVATE_KEY = os.getenv("PRIVATE_KEY")
