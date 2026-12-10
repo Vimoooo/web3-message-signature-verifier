@@ -23,7 +23,7 @@ signed = w3.eth.account.sign_message(
     w3.geth_poa_middleware
     if False else
     type(
-        "Message",
+        "",
         (),
         {"version": b"E", "header": b"thereum Signed Message:\n",
          "body": encoded_message}
